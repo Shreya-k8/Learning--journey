@@ -16,3 +16,9 @@
 - Learned the `isdigit()` method to identify numbers in a string.
 - Debugged Java compilation errors (Scanner import).
 - Explored ideas for a Voice AI Hackathon.
+- ## Day 8 - 26 Nov 2026
+- Completed Python Fundamentals certification from Infosys Springboard.
+- Reviewed core Python concepts (loops, variables, data types).
+
+## Day 9 - 27 Nov 2026
+- Resumed daily coding practice.
